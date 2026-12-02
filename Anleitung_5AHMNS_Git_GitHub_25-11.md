@@ -182,3 +182,4 @@ git push -u origin uebung-git
 - [Git – Konfiguration](https://git-scm.com/docs/git-config)
 - [Git – Diff](https://git-scm.com/docs/git-diff)
 - [GitHub – Anmeldung mit Git Credential Manager](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git?platform=windows)
+Heute übe ich, zwei Dateien zu ändern und nur eine davon zu committen.
